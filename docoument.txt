@@ -1,0 +1,4 @@
+Hello, World
+This is a real world document Editor.
+	Indented text after a tab space.
+[image :Picture.jpg]

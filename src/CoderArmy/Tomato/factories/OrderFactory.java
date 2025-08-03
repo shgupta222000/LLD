@@ -1,0 +1,11 @@
+package CoderArmy.Tomato.factories;
+
+import CoderArmy.Tomato.models.*;
+import CoderArmy.Tomato.strategies.PaymentStrategy;
+
+import java.util.List;
+
+public interface OrderFactory {
+    Order createOrder(User user, Cart cart, Restaurant restaurant, List<MenuItem>menuItems,
+                      PaymentStrategy paymentStrategy, double totalCost, String orderType);
+}
